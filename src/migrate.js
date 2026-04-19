@@ -1,4 +1,4 @@
-require('dotenv').config();
+// dotenv
 const db = require('./database/db');
 
 console.log('🌸 Migratsiya boshlanmoqda...');
